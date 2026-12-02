@@ -1,18 +1,80 @@
-# 💫 About Me:
-👋 Hi there, I'm Vinayprakash<br><br>🔭 I'm currently working on an AI-based Smart Energy and Carbon Emission Optimization System<br><br>👯 I'm looking to collaborate on AI/ML, Flask, and Full Stack Web projects<br><br>🤝 I'm looking for help with System Design and Deploying AI Models<br><br>🌱 I'm currently learning Advanced DSA, Deep Learning, and Full Stack Development<br><br>💬 Ask me about Python, Java, Flask, TensorFlow/Keras, OpenCV, and Hackathons<br><br>⚡ Fun fact: I love building AI-powered projects from model to web app, and I've taken part in 3 hackathons.
+<div align="center">
 
+<img src="./profile/cards/01-header.svg" width="100%" alt="Vinayprakash Header Card" />
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/vinayprakash-gummat-758499301/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vinayprakashvg@gmail.com) 
+<br/>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=reddyvinay0612&theme=graywhite&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=reddyvinay0612&theme=graywhite&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=reddyvinay0612&theme=graywhite&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<a href="https://github.com/reddyvinay0612">
+  <img src="https://komarev.com/ghpvc/?username=reddyvinay0612&color=FF8A3D&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</a>
 
----
-[![](https://komarev.com/ghpvc/?username=reddyvinay0612&icon=0&color=0)](https://visitcount.itsvg.in)
+<br/><br/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="./profile/cards/02-about.svg" width="100%" alt="About Vinayprakash Chat Card" />
+
+<br/><br/>
+
+<img src="./profile/cards/03-tech-stack.svg" width="100%" alt="Tech Stack 3D Orbit Card" />
+
+<br/><br/>
+
+<img src="./profile/cards/04a-stats.svg" width="49%" alt="GitHub Stats 3D Card" />
+<img src="./profile/cards/04b-languages.svg" width="49%" alt="Most Used Languages 3D Donut Card" />
+
+<br/><br/>
+
+<img src="./profile/cards/05-streak.svg" width="100%" alt="Contribution Streak Card" />
+
+<br/><br/>
+
+<img src="./profile/cards/06-tetris.svg" width="100%" alt="Contribution Tetris Card" />
+
+<br/><br/>
+
+<img src="./profile/cards/07-activity.svg" width="100%" alt="60-Day Contribution Activity 3D Ribbon" />
+
+<br/><br/>
+
+<img src="./profile/cards/08-trophies.svg" width="100%" alt="Trophy Cabinet Card" />
+
+<br/><br/>
+
+<img src="./profile/cards/09-achievements.svg" width="100%" alt="GitHub Achievements Card" />
+
+<br/><br/>
+
+<img src="./profile/cards/10-competitive.svg" width="100%" alt="Competitive Programming Card" />
+
+<br/><br/>
+
+<a href="https://github.com/reddyvinay0612/Gym-WhatsApp-Automation-Using-n8n">
+  <img src="./profile/cards/11a-project-1.svg" width="49%" alt="Gym WhatsApp Automation Using n8n" />
+</a>
+<a href="https://github.com/reddyvinay0612/Smart-Hotel-QR-Workflow-Automation-System-Using-n8n">
+  <img src="./profile/cards/11b-project-2.svg" width="49%" alt="Smart Hotel QR Workflow Automation System" />
+</a>
+
+<br/>
+
+<a href="https://github.com/reddyvinay0612/EcoWatt-Smart-Grid-System">
+  <img src="./profile/cards/11c-project-3.svg" width="49%" alt="EcoWatt Smart Grid System" />
+</a>
+<a href="https://github.com/reddyvinay0612/House-Price-Prediction">
+  <img src="./profile/cards/11d-project-4.svg" width="49%" alt="House Price Prediction" />
+</a>
+
+<br/><br/>
+
+<a href="mailto:vinayprakashvg@gmail.com"><img src="./profile/cards/12a-link-email.svg" width="13.4%" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/vinayprakash-gummat-758499301/"><img src="./profile/cards/12b-link-linkedin.svg" width="13.4%" alt="LinkedIn" /></a>
+<a href="https://github.com/reddyvinay0612"><img src="./profile/cards/12c-link-github.svg" width="13.4%" alt="GitHub" /></a>
+<a href="https://leetcode.com/u/reddyvinay0612/"><img src="./profile/cards/12d-link-leetcode.svg" width="13.4%" alt="LeetCode" /></a>
+<a href="https://www.codechef.com/users/reddyvinay0612"><img src="./profile/cards/12e-link-codechef.svg" width="13.4%" alt="CodeChef" /></a>
+<a href="https://www.geeksforgeeks.org/user/reddyvinay0612/"><img src="./profile/cards/12f-link-geeksforgeeks.svg" width="13.4%" alt="GeeksforGeeks" /></a>
+<a href="https://www.hackerrank.com/profile/reddyvinay0612"><img src="./profile/cards/12g-link-hackerrank.svg" width="13.4%" alt="HackerRank" /></a>
+
+<br/><br/>
+
+<img src="./profile/cards/13-footer.svg" width="100%" alt="Thanks for stopping by footer" />
+
+</div>

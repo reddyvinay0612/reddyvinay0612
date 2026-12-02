@@ -1,0 +1,183 @@
+{
+  "username": "reddyvinay0612",
+  "name": "Vinayprakash",
+  "roles": [
+    "Software Dev Intern",
+    "Full-Stack Builder",
+    "AI / ML Engineer",
+    "n8n Automation Dev"
+  ],
+  "location": "Kalaburgi, Karnataka, India",
+  "college": "PESITM Shivamogga · B.E. CSD (2023-2027)",
+  "learning": "Advanced DSA · System Design · Deep Learning",
+  "status": "open to intern",
+  "chat": [
+    { "from": "q", "text": "Hey! What are you currently studying & building?" },
+    { "from": "a", "text": "Final-year B.E. CSD at PESITM (7.65 GPA) building AI & n8n systems." },
+    { "from": "q", "text": "What's your core engineering stack?" },
+    { "from": "a", "text": "Python, Java, JS/TS, React, FastAPI, Node.js, PyTorch & n8n." },
+    { "from": "q", "text": "Favorite project you shipped recently?" },
+    { "from": "a", "text": "EcoWatt AI + Smart Hotel QR & Gym WhatsApp n8n automations." },
+    { "from": "q", "text": "Any hackathons or industrial exposure?" },
+    { "from": "a", "text": "3 hackathons (HackFest '26, Sigma) + BOSCH & IISc SERC visits!" }
+  ],
+  "rings": [
+    {
+      "title": "01 // LANGUAGES & DATA",
+      "color": "#FF8A3D",
+      "direction": 1,
+      "tools": [
+        "python", "javascript", "typescript", "java", "c", "html5",
+        "css", "mysql", "sqlite", "mongodb", "postgresql", "sqlalchemy"
+      ]
+    },
+    {
+      "title": "02 // WEB & AUTOMATION",
+      "color": "#FFD45C",
+      "direction": -1,
+      "tools": [
+        "react", "vite", "nodedotjs", "express", "fastapi", "flask",
+        "django", "n8n", "tailwindcss", "angular", "firebase", "supabase"
+      ]
+    },
+    {
+      "title": "03 // AI / ML & DEVOPS",
+      "color": "#8FD694",
+      "direction": 1,
+      "tools": [
+        "pytorch", "tensorflow", "keras", "scikitlearn", "opencv", "pandas",
+        "numpy", "docker", "git", "github", "figma", "pytest"
+      ]
+    }
+  ],
+  "orbit_tools": [
+    "python", "react", "n8n", "fastapi", "pytorch", "nodedotjs", "docker", "typescript"
+  ],
+  "competitive": [
+    {
+      "platform": "LeetCode",
+      "icon": "leetcode",
+      "color": "#FF8A3D",
+      "stat": "DSA & OOP",
+      "sub": "Arrays · Graphs · DP",
+      "progress": 0.72,
+      "note": "Active Practice"
+    },
+    {
+      "platform": "CodeChef",
+      "icon": "codechef",
+      "color": "#FF9EB1",
+      "stat": "Contests",
+      "sub": "Greedy · Math · Trees",
+      "progress": 0.64,
+      "note": "Problem Solving"
+    },
+    {
+      "platform": "GeeksforGeeks",
+      "icon": "geeksforgeeks",
+      "color": "#8FD694",
+      "stat": "Core CS",
+      "sub": "DSA · OOD · DBMS",
+      "progress": 0.78,
+      "note": "Interview Prep"
+    },
+    {
+      "platform": "HackerRank",
+      "icon": "hackerrank",
+      "color": "#FFD45C",
+      "stat": "Python & Java",
+      "sub": "Problem Solving · SQL",
+      "progress": 0.82,
+      "note": "Verified Skills"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "Gym-WhatsApp-Automation-Using-n8n",
+      "title": "Gym-WhatsApp-Automation-n8n",
+      "color": "#FF8A3D",
+      "desc1": "7 modular n8n workflows automating member onboarding, expiry alerts,",
+      "desc2": "19:00 IST WhatsApp retention nudges & a React Command Center UI.",
+      "language": "JavaScript",
+      "tech": ["n8n", "whatsapp", "googlesheets", "react", "vite"]
+    },
+    {
+      "repo": "Smart-Hotel-QR-Workflow-Automation-System-Using-n8n",
+      "title": "Smart-Hotel-QR-Automation",
+      "color": "#FF9EB1",
+      "desc1": "Contactless hospitality suite with 6 event-driven n8n webhooks,",
+      "desc2": "QR room/table ordering, GST billing & 6 role-gated Node portals.",
+      "language": "JavaScript",
+      "tech": ["n8n", "nodedotjs", "react", "express", "sqlite"]
+    },
+    {
+      "repo": "EcoWatt-Smart-Grid-System",
+      "title": "EcoWatt-Smart-Grid-System",
+      "color": "#8FD694",
+      "desc1": "Full-stack residential energy & carbon optimizer with FastAPI & React,",
+      "desc2": "featuring CNN-LSTM load forecasting and anomaly spike alerts.",
+      "language": "Python",
+      "tech": ["pytorch", "fastapi", "react", "vite", "scikitlearn"]
+    },
+    {
+      "repo": "House-Price-Prediction",
+      "title": "House-Price-Prediction",
+      "color": "#FFD45C",
+      "desc1": "Explainable Indian real-estate valuation portal with TreeSHAP XAI,",
+      "desc2": "ML model comparison, district insights & a React dashboard.",
+      "language": "JavaScript",
+      "tech": ["python", "scikitlearn", "react", "flask", "pandas"]
+    }
+  ],
+  "links": [
+    {
+      "slug": "email",
+      "label": "Email",
+      "icon": "gmail",
+      "color": "#FF8A3D",
+      "url": "mailto:vinayprakashvg@gmail.com"
+    },
+    {
+      "slug": "linkedin",
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "color": "#FFD45C",
+      "url": "https://www.linkedin.com/in/vinayprakash-gummat-758499301/"
+    },
+    {
+      "slug": "github",
+      "label": "GitHub",
+      "icon": "github",
+      "color": "#8FD694",
+      "url": "https://github.com/reddyvinay0612"
+    },
+    {
+      "slug": "leetcode",
+      "label": "LeetCode",
+      "icon": "leetcode",
+      "color": "#FF9EB1",
+      "url": "https://leetcode.com/u/reddyvinay0612/"
+    },
+    {
+      "slug": "codechef",
+      "label": "CodeChef",
+      "icon": "codechef",
+      "color": "#FF8A3D",
+      "url": "https://www.codechef.com/users/reddyvinay0612"
+    },
+    {
+      "slug": "geeksforgeeks",
+      "label": "GFG",
+      "icon": "geeksforgeeks",
+      "color": "#8FD694",
+      "url": "https://www.geeksforgeeks.org/user/reddyvinay0612/"
+    },
+    {
+      "slug": "hackerrank",
+      "label": "HackerRank",
+      "icon": "hackerrank",
+      "color": "#FFD45C",
+      "url": "https://www.hackerrank.com/profile/reddyvinay0612"
+    }
+  ]
+}
